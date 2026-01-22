@@ -386,14 +386,6 @@ Expected accuracy is within **0.1-0.5%** of the original Torch version due to:
 - **Memory**: ~10-20% more GPU memory (PyTorch caching allocator)
 - **Features**: Better debugging, more readable code, active community
 
-## 🤝 Authors
-
-- **Felix Juefei-Xu** - [Website](http://xujuefei.com)
-- **Vishnu Naresh Boddeti** - [Website](http://vishnu.boddeti.net)  
-- **Marios Savvides**
-
-Carnegie Mellon University and Michigan State University
-
 ## 📜 License
 
 This project follows the original BSD-style license.
